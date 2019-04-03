@@ -1,0 +1,1 @@
+Exemplo: São paulo tem 10 faculdades, quando clico em um aparece uma marcação, quando clico em outro aparece uma segunda marcação e assim por diante
